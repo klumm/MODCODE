@@ -1,0 +1,12 @@
+name = "Sodium"
+filename = "sodium-fabric-0.8.15+mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "b3010f80fdc0d2b152bdf8185a614b55a910a455"
+
+[update.modrinth]
+mod-id = "AANobbMI"
+version = "P6SEPTir"

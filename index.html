@@ -1,168 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MODCODE | Minecraft Modpacks</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
-:root{--green:#5b8c35;--dark:#26351e;--panel:#c6c6c6;--blue:#3c6b91;--text:#171717}
-*{box-sizing:border-box}
-body{margin:0;color:var(--text);font-family:Tahoma,Arial,sans-serif;background:#4a4a4a url('https://www.transparenttextures.com/patterns/black-thread-light.png');}
-.topbar{background:#222;color:#eee;border-bottom:4px solid #111;padding:10px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.brand{font-family:'Press Start 2P',monospace;font-size:18px;color:#9bd35c;text-shadow:3px 3px #000;letter-spacing:1px}
-.tagline{font-family:'VT323',monospace;font-size:23px;color:#bbb}
-.wrap{max-width:1080px;margin:22px auto;padding:0 14px}
-.hero{background:linear-gradient(#6b9c4b,#42652e);border:4px solid #222;box-shadow:inset 3px 3px #a8d27c,inset -3px -3px #29401b,5px 5px #111;padding:28px 20px;color:#fff;text-align:center}
-.hero h1{font-family:'Press Start 2P',monospace;font-size:22px;line-height:1.8;text-shadow:3px 3px #28391b;margin:4px 0 15px}
-.hero p{font-family:'VT323',monospace;font-size:28px;margin:0 0 20px;color:#e5f2d9}
-.button{display:inline-block;background:#bdbdbd;border:3px solid #222;box-shadow:inset 3px 3px #eee,inset -3px -3px #666,3px 3px #111;padding:11px 17px;color:#111;text-decoration:none;font-weight:bold;cursor:pointer}
-.button:hover{background:#d5d5d5;transform:translateY(-1px)}
-.button:active{box-shadow:inset 3px 3px #666,inset -3px -3px #eee;transform:translate(2px,2px)}
-.layout{display:grid;grid-template-columns:230px 1fr;gap:16px;margin-top:18px}
-.panel{background:var(--panel);border:3px solid #222;box-shadow:inset 2px 2px #fff,inset -2px -2px #666,4px 4px #111;padding:14px}
-.panel-title{background:#344c2b;color:#fff;font-weight:bold;padding:9px;margin:-2px -2px 12px;border:2px solid #222;text-shadow:1px 1px #111}
-.side-links{display:grid;gap:8px}
-.side-links a{background:#aaa;border:2px solid #333;padding:9px;color:#111;text-decoration:none;font-weight:bold;box-shadow:inset 2px 2px #ddd,inset -2px -2px #666}
-.side-links a:hover{background:#d2d2d2}
-.notice{font-size:13px;line-height:1.6;background:#e3e3e3;border:2px dashed #666;padding:10px;margin-top:14px}
-.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
-.section-head h2{font-size:18px;margin:0}
-.search{padding:9px;border:2px solid #333;background:#eee;font-size:14px;min-width:190px}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.card{background:#aaa;border:3px solid #222;box-shadow:inset 2px 2px #ddd,inset -2px -2px #666;padding:10px}
-.thumb{height:125px;background:#344c2b;display:flex;align-items:center;justify-content:center;border:2px solid #222;overflow:hidden}
-.thumb img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
-.pack-name{font-weight:bold;font-size:16px;margin:10px 0 6px}
-.meta{font-family:'VT323',monospace;font-size:21px;color:#333}
-.card p{font-size:13px;line-height:1.5;min-height:39px}
-.card-actions{display:flex;gap:8px;flex-wrap:wrap}
-.small{padding:7px 10px;font-size:12px}
-.status{font-family:'VT323',monospace;font-size:21px;color:#29451b}
-footer{margin:20px 0 35px;text-align:center;color:#ddd;font-family:'VT323',monospace;font-size:23px}
-.modal{display:none;position:fixed;inset:0;background:#000b;align-items:center;justify-content:center;padding:15px;z-index:5}
-.modal-box{max-width:550px;width:100%;background:#c6c6c6;border:4px solid #222;box-shadow:inset 3px 3px #fff,inset -3px -3px #666,6px 6px #000;padding:18px}
-.modal-box h2{margin-top:0}
-.modal-box p{line-height:1.6}
-@media(max-width:720px){.layout{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero h1{font-size:16px}.brand{font-size:14px}}
-</style>
-</head>
-<body>
-<header class="topbar">
-  <div class="brand">▣ MODCODE</div>
-  <div class="tagline">Minecraft modpacks • made the old-school way</div>
-</header>
-<div class="wrap">
-  <section class="hero">
-    <h1>YOUR NEXT MINECRAFT ADVENTURE</h1>
-    <p>Discover modpacks. Download. Play. Repeat.</p>
-    <a class="button" href="#modpacks">[ BROWSE MODPACKS ]</a>
-  </section>
-
-  <div class="layout">
-    <aside>
-      <section class="panel">
-        <div class="panel-title">Navigation</div>
-        <nav class="side-links">
-          <a href="#home">» Home</a>
-          <a href="#modpacks">» Modpacks</a>
-          <a href="#about">» About MODCODE</a>
-          <a href="#packwiz">» Packwiz Guide</a>
-        </nav>
-        <div class="notice"><b>Welcome, player!</b><br>Welcome to MODCODE, a little corner of the internet for Minecraft modpacks. Built with a classic web vibe.</div>
-      </section>
-      <section class="panel" style="margin-top:15px">
-        <div class="panel-title">Site Status</div>
-        <div class="status">● ONLINE</div>
-        <small>Static GitHub Pages site</small>
-      </section>
-    </aside>
-
-    <main>
-      <section class="panel" id="modpacks">
-        <div class="section-head">
-          <h2>Featured Modpacks</h2>
-          <input class="search" id="search" type="search" placeholder="Search modpacks..." aria-label="Search modpacks">
-        </div>
-        <div class="cards" id="cards">
-          <article class="card" data-name="classic survival">
-            <div class="thumb"><img src="https://images.unsplash.com/photo-1607513746994-51f730a44832?auto=format&fit=crop&w=700&q=80" alt="Pixel-style landscape placeholder"></div>
-            <div class="pack-name">Classic Survival</div>
-            <div class="meta">Minecraft 1.20.1 • Fabric</div>
-            <p>A classic survival experience with quality-of-life mods and a familiar vanilla feel.</p>
-            <div class="card-actions"><button class="button small" onclick="showPack('Classic Survival','Minecraft 1.20.1 • Fabric','A classic survival experience with quality-of-life mods and a familiar vanilla feel.')">Details</button><a class="button small" href="#packwiz">Install Info</a></div>
-          </article>
-          <article class="card" data-name="exploration plus">
-            <div class="thumb"><img src="https://images.unsplash.com/photo-1627856013091-f4c9f0a2a6c1?auto=format&fit=crop&w=700&q=80" alt="Blocky game landscape placeholder"></div>
-            <div class="pack-name">Exploration+</div>
-            <div class="meta">Minecraft 1.21.1 • Fabric</div>
-            <p>Explore new places, discover useful tools, and add a little more adventure to your world.</p>
-            <div class="card-actions"><button class="button small" onclick="showPack('Exploration+','Minecraft 1.21.1 • Fabric','Explore new places, discover useful tools, and add a little more adventure to your world.')">Details</button><a class="button small" href="#packwiz">Install Info</a></div>
-          </article>
-          <article class="card" data-name="performance kit">
-            <div class="thumb"><img src="https://images.unsplash.com/photo-1614294149010-950b698f72c0?auto=format&fit=crop&w=700&q=80" alt="Gaming setup placeholder"></div>
-            <div class="pack-name">Performance Kit</div>
-            <div class="meta">Minecraft 1.21.1 • Fabric</div>
-            <p>Lightweight performance and visual improvements for a smoother Minecraft experience.</p>
-            <div class="card-actions"><button class="button small" onclick="showPack('Performance Kit','Minecraft 1.21.1 • Fabric','Lightweight performance and visual improvements for a smoother Minecraft experience.')">Details</button><a class="button small" href="#packwiz">Install Info</a></div>
-          </article>
-          <article class="card" data-name="old school beta">
-            <div class="thumb"><img src="https://images.unsplash.com/photo-1603481546238-487240415921?auto=format&fit=crop&w=700&q=80" alt="Retro pixel game placeholder"></div>
-            <div class="pack-name">Old School Beta</div>
-            <div class="meta">Minecraft Beta • Retro</div>
-            <p>A nostalgic collection inspired by the simple, old-school Minecraft days.</p>
-            <div class="card-actions"><button class="button small" onclick="showPack('Old School Beta','Minecraft Beta • Retro','A nostalgic collection inspired by the simple, old-school Minecraft days.')">Details</button><a class="button small" href="#packwiz">Install Info</a></div>
-          </article>
-        </div>
-        <p id="empty" style="display:none">No modpacks found. Try another search.</p>
-      </section>
-
-      <section class="panel" id="about" style="margin-top:15px">
-        <div class="panel-title">About MODCODE</div>
-        <p>MODCODE is a retro-inspired Minecraft modpack hub. The goal: make discovering and sharing modpacks simple, while keeping the charm of the old Minecraft web.</p>
-        <p><b>Note:</b> The packs shown here are demo cards. Add your real pack downloads and project details before publishing.</p>
-      </section>
-
-      <section class="panel" id="packwiz" style="margin-top:15px">
-        <div class="panel-title">Packwiz Installation</div>
-        <p>Packwiz can keep a modpack manifest updated and help players install or update packs with a compatible launcher or installer.</p>
-        <a class="button" href="https://packwiz.in" target="_blank" rel="noopener">Visit Packwiz Website</a>
-        <p class="notice">GitHub Pages hosts this website only. Actual modpack files and Packwiz update manifests must be published separately and linked here.</p>
-      </section>
-    </main>
-  </div>
-  <footer>MODCODE © 2026 • A little nostalgia, a lot of blocks.</footer>
-</div>
-
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" onclick="if(event.target===this)closeModal()">
-  <div class="modal-box">
-    <h2 id="modal-title">Modpack Details</h2>
-    <div class="meta" id="modal-meta"></div>
-    <p id="modal-desc"></p>
-    <p><b>Download:</b> Demo entry. Replace this with your real Packwiz pack link.</p>
-    <button class="button" onclick="closeModal()">Close Window</button>
-  </div>
-</div>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MODCODE — Minecraft Modpack Archive</title><meta name="description" content="A retro Minecraft modpack hub."><style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#383838;color:#161616;font:14px Tahoma,Arial;background-image:linear-gradient(45deg,#303030 25%,transparent 25%),linear-gradient(-45deg,#303030 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#303030 75%),linear-gradient(-45deg,transparent 75%,#303030 75%);background-size:14px 14px;background-position:0 0,0 7px,7px -7px,-7px 0}.top{background:#202020;color:#eee;border-bottom:5px solid #111;padding:13px max(18px,calc((100% - 1120px)/2));display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.logo{font:20px 'Press Start 2P';color:#9dd667;text-shadow:3px 3px #000}.sub{font:25px VT323;color:#c6c6c6}.wrap{max-width:1120px;margin:22px auto;padding:0 14px}.hero{padding:32px 20px;text-align:center;color:white;background:linear-gradient(#6c994b 0 18%,#527b38 18%);border:4px solid #161616;box-shadow:inset 3px 3px #b3d78a,inset -3px -3px #304b22,5px 5px #111}.hero h1{font:clamp(15px,3vw,25px)/1.8 'Press Start 2P';text-shadow:4px 4px #273b1d;margin:0 0 15px}.hero p{font:30px VT323;margin:0 0 20px;color:#e9f3dc}.btn{display:inline-block;background:#bdbdbd;border:3px solid #222;box-shadow:inset 3px 3px #eee,inset -3px -3px #666,3px 3px #111;padding:10px 14px;color:#111;text-decoration:none;font-weight:bold;cursor:pointer}.btn:hover{background:#ddd}.btn:active{transform:translate(2px,2px);box-shadow:inset 3px 3px #666,inset -3px -3px #eee}.nav{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.nav a{background:#333;color:#eee;border:3px solid #111;padding:11px 13px;text-decoration:none;font-weight:bold;box-shadow:inset 2px 2px #666,inset -2px -2px #171717}.nav a:hover{background:#4e7336}.layout{display:grid;grid-template-columns:230px 1fr;gap:16px}.panel{background:#c5c5c5;border:3px solid #222;box-shadow:inset 2px 2px #eee,inset -2px -2px #666,4px 4px #111;padding:14px;margin-bottom:15px}.bar{background:#344d2b;color:white;font-weight:bold;padding:10px;margin:-2px -2px 13px;border:2px solid #222}.side a{display:block;background:#aaa;border:2px solid #333;padding:9px;margin:7px 0;color:#111;text-decoration:none;font-weight:bold;box-shadow:inset 2px 2px #ddd,inset -2px -2px #666}.side a:hover{background:#ddd}.note{font:22px VT323;line-height:1.2;background:#e0e0e0;border:2px dashed #666;padding:10px;margin-top:12px}.online{font:25px VT323;color:#285020}.head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}.head h2{margin:0;font-size:19px}.search{background:#eee;border:2px solid #333;padding:9px;min-width:200px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:13px}.filters button{padding:7px 10px;background:#aaa;border:2px solid #333;cursor:pointer}.filters button.sel{background:#4d7135;color:white}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{background:#aaa;border:3px solid #222;box-shadow:inset 2px 2px #ddd,inset -2px -2px #666;padding:10px}.cover{height:130px;border:2px solid #222;display:grid;place-items:center;color:white;font:13px 'Press Start 2P';text-align:center;line-height:1.7;text-shadow:3px 3px #111;background:linear-gradient(#7fa4c5 0 45%,#426a2d 45% 75%,#64452b 75%);position:relative}.cover.cave{background:linear-gradient(#343d4b,#23282b 58%,#594532)}.cover.red{background:linear-gradient(#b97c4a,#7d4c2e 50%,#3f4c29)}.cover.blue{background:linear-gradient(#6994bd,#456d8c 48%,#35542c)}.name{font-weight:bold;font-size:16px;margin:10px 0 5px}.meta{font:21px VT323;color:#333}.card p{font-size:13px;line-height:1.5;min-height:42px}.actions{display:flex;gap:8px;flex-wrap:wrap}.small{font-size:12px;padding:7px 10px}.tag{display:inline-block;background:#555;color:#eee;padding:4px 6px;font-size:11px;margin:3px 3px 0 0}.mods{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mod{background:#aaa;border:2px solid #333;padding:10px}.mod strong{display:block;margin-bottom:5px}.hidden{display:none!important}.log li{margin:9px 0;line-height:1.5}.footer{text-align:center;color:#ddd;font:24px VT323;margin:22px 0 35px}.modal{display:none;position:fixed;inset:0;background:#000b;align-items:center;justify-content:center;padding:15px;z-index:8}.modalbox{max-width:560px;width:100%;background:#c5c5c5;border:4px solid #222;box-shadow:inset 3px 3px #eee,inset -3px -3px #666,6px 6px #000;padding:18px}.modalbox p{line-height:1.6}@media(max-width:760px){.layout{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.mods{grid-template-columns:repeat(2,1fr)}.logo{font-size:15px}.hero h1{font-size:15px}}@media(max-width:430px){.mods{grid-template-columns:1fr}.search{width:100%}}
+</style></head><body>
+<header class="top"><div class="logo">▣ MODCODE</div><div class="sub">Minecraft modpacks • the old-school way</div></header><div class="wrap" id="home">
+<section class="hero"><h1>WELCOME, PLAYER!</h1><p>Your next adventure starts here.</p><a class="btn" href="#modpacks">[ EXPLORE MODPACKS ]</a></section>
+<nav class="nav"><a href="#home">HOME</a><a href="#modpacks">MODPACKS</a><a href="#mods">MOD LIBRARY</a><a href="#downloads">DOWNLOADS</a><a href="#updates">CHANGELOG</a><a href="#about">ABOUT</a></nav>
+<div class="layout"><aside><section class="panel"><div class="bar">Navigation</div><div class="side"><a href="#home">» Home page</a><a href="#modpacks">» Modpack archive</a><a href="#mods">» Browse mods</a><a href="#downloads">» Packwiz setup</a><a href="#updates">» Site updates</a></div><div class="note"><b>Hey there!</b><br>Welcome to MODCODE, a little Minecraft corner with a big 2010s web vibe.</div></section><section class="panel"><div class="bar">Site status</div><div class="online">● ONLINE</div><small>Hosted on GitHub Pages</small><hr><small>Version: 0.2 — Retro build</small></section><section class="panel"><div class="bar">Quick links</div><a href="https://packwiz.in" target="_blank" rel="noopener">Packwiz homepage ↗</a><br><a href="https://modrinth.com/mods" target="_blank" rel="noopener">Modrinth mods ↗</a></section></aside>
+<main><section class="panel" id="modpacks"><div class="head"><h2>Featured Modpacks</h2><input id="search" class="search" type="search" placeholder="Search modpacks..." aria-label="Search modpacks"></div><div class="filters"><button class="sel" data-filter="all">All packs</button><button data-filter="Fabric">Fabric</button><button data-filter="Forge">Forge</button><button data-filter="Retro">Retro</button></div><div class="cards" id="cards">
+<article class="card" data-name="classic survival" data-loader="Fabric"><div class="cover"><span>CLASSIC<br>SURVIVAL</span></div><div class="name">Classic Survival</div><div class="meta">Minecraft 1.20.1 • Fabric</div><span class="tag">SURVIVAL</span><span class="tag">VANILLA+</span><p>Vanilla vibes, useful quality-of-life features, and a classic survival feel.</p><div class="actions"><button class="btn small" onclick="details('Classic Survival','Minecraft 1.20.1 • Fabric','Vanilla vibes, useful quality-of-life features, and a classic survival feel.')">PACK INFO</button><a class="btn small" href="#downloads">INSTALL HELP</a></div></article>
+<article class="card" data-name="cave quest exploration" data-loader="Fabric"><div class="cover cave"><span>CAVE<br>QUEST</span></div><div class="name">Cave Quest</div><div class="meta">Minecraft 1.21.1 • Fabric</div><span class="tag">EXPLORATION</span><span class="tag">ADVENTURE</span><p>More discoveries, new challenges, and a little extra adventure in every world.</p><div class="actions"><button class="btn small" onclick="details('Cave Quest','Minecraft 1.21.1 • Fabric','More discoveries, new challenges, and a little extra adventure in every world.')">PACK INFO</button><a class="btn small" href="#downloads">INSTALL HELP</a></div></article>
+<article class="card" data-name="performance kit fps" data-loader="Fabric"><div class="cover blue"><span>FPS<br>BOOST</span></div><div class="name">Performance Kit</div><div class="meta">Minecraft 1.21.1 • Fabric</div><span class="tag">LIGHTWEIGHT</span><span class="tag">FPS</span><p>A lightweight collection focused on smoother gameplay and performance tools.</p><div class="actions"><button class="btn small" onclick="details('Performance Kit','Minecraft 1.21.1 • Fabric','A lightweight collection focused on smoother gameplay and performance tools.')">PACK INFO</button><a class="btn small" href="#downloads">INSTALL HELP</a></div></article>
+<article class="card" data-name="old school beta nostalgia" data-loader="Retro"><div class="cover red"><span>OLD<br>SCHOOL</span></div><div class="name">Old School Beta</div><div class="meta">Minecraft Beta • Retro</div><span class="tag">NOSTALGIA</span><span class="tag">CLASSIC</span><p>A tribute to the simpler days of Minecraft, with a vintage pixel-game atmosphere.</p><div class="actions"><button class="btn small" onclick="details('Old School Beta','Minecraft Beta • Retro','A tribute to the simpler days of Minecraft, with a vintage pixel-game atmosphere.')">PACK INFO</button><a class="btn small" href="#downloads">INSTALL HELP</a></div></article></div><p id="empty" class="hidden">No packs match that search. Try another keyword.</p><p class="note">These are demo cards, not published playable modpacks yet.</p></section>
+<section class="panel" id="mods"><div class="bar">Mod Library — sample entries</div><div class="mods"><div class="mod"><strong>Sodium</strong><small>Performance • Fabric</small></div><div class="mod"><strong>Lithium</strong><small>Optimization • Fabric</small></div><div class="mod"><strong>FerriteCore</strong><small>Memory • Fabric/Forge</small></div><div class="mod"><strong>Mod Menu</strong><small>Configuration • Fabric</small></div><div class="mod"><strong>JourneyMap</strong><small>Mapping • Forge/Fabric</small></div><div class="mod"><strong>JEI</strong><small>Item browser • Forge</small></div></div><p class="note">Sample entries only. Check Minecraft version, loader, and mod license before adding a mod to a pack.</p></section>
+<section class="panel" id="downloads"><div class="bar">Downloads & Packwiz</div><h3>How Packwiz works</h3><p>Packwiz stores a modpack manifest and helps keep a mod list and updates in sync. GitHub Pages hosts this website; it does not run Packwiz or install mods on a player's computer.</p><ol><li>Publish a real Packwiz pack and its update manifest.</li><li>Link the pack's installer or launcher instructions here.</li><li>Players use a compatible launcher or installer to install and update it.</li></ol><a class="btn" href="https://packwiz.in" target="_blank" rel="noopener">OPEN PACKWIZ ↗</a> <a class="btn" href="https://github.com/packwiz/packwiz" target="_blank" rel="noopener">PACKWIZ GITHUB ↗</a></section>
+<section class="panel" id="updates"><div class="bar">Changelog</div><ul class="log"><li><b>v0.2 — Retro site build</b><br>Added pack search, loader filters, detail popups, mod library, and Packwiz help.</li><li><b>v0.1 — First layout</b><br>Classic Minecraft-inspired homepage and pack cards.</li></ul></section>
+<section class="panel" id="about"><div class="bar">About MODCODE</div><p>MODCODE is a retro-inspired Minecraft modpack hub designed to feel like an old fan page from 2012–2015: chunky buttons, pixel fonts, earthy colors, and no modern dashboard nonsense.</p><p>Made for players who miss the old Minecraft internet.</p></section></main></div><footer class="footer">MODCODE © 2026 — Keep crafting, player.</footer></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt" onclick="if(event.target===this)closeModal()"><div class="modalbox"><h2 id="mt">Pack details</h2><div class="meta" id="mm"></div><p id="md"></p><p class="note">This is a sample pack listing. A real download link will be added once the Packwiz pack is published.</p><button class="btn" onclick="closeModal()">CLOSE WINDOW</button></div></div>
 <script>
-const search = document.getElementById('search');
-search.addEventListener('input', () => {
-  const q = search.value.toLowerCase().trim();
-  let visible = 0;
-  document.querySelectorAll('.card').forEach(card => {
-    const show = card.dataset.name.includes(q) || card.textContent.toLowerCase().includes(q);
-    card.style.display = show ? '' : 'none';
-    if(show) visible++;
-  });
-  document.getElementById('empty').style.display = visible ? 'none' : '';
-});
-function showPack(name, meta, desc) {
-  document.getElementById('modal-title').textContent = name;
-  document.getElementById('modal-meta').textContent = meta;
-  document.getElementById('modal-desc').textContent = desc;
-  document.getElementById('modal').style.display = 'flex';
-}
-function closeModal(){document.getElementById('modal').style.display='none'}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-</script>
-</body>
-</html>
+let filter='all';const search=document.getElementById('search');function runFilter(){let q=search.value.toLowerCase().trim(),n=0;document.querySelectorAll('.card').forEach(c=>{let ok=(c.textContent.toLowerCase().includes(q)||c.dataset.name.includes(q))&&(filter==='all'||c.dataset.loader===filter);c.classList.toggle('hidden',!ok);if(ok)n++});document.getElementById('empty').classList.toggle('hidden',n>0)}search.addEventListener('input',runFilter);document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('sel',x===b));runFilter()}));function details(n,m,d){document.getElementById('mt').textContent=n;document.getElementById('mm').textContent=m;document.getElementById('md').textContent=d;document.getElementById('modal').style.display='flex'}function closeModal(){document.getElementById('modal').style.display='none'}document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+</script></body></html>

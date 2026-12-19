@@ -1,0 +1,13 @@
+name = "MODCODE Starter Pack"
+author = "klumm"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "59d01bd0e1be229d2dc331f8372c32e282d46377c68241f91e5e157506802a20"
+
+[versions]
+minecraft = "1.21.1"
+fabric = "0.16.10"

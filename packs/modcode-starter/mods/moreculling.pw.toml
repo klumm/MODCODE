@@ -1,0 +1,12 @@
+name = "MoreCulling"
+filename = "moreculling-fabric-1.21.1-1.0.11.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/51shyZVL/versions/zze1l7gB/moreculling-fabric-1.21.1-1.0.11.jar"
+hash-format = "sha1"
+hash = "f962d360322dbc37146bf32391f80bef0d3491f3"
+
+[update.modrinth]
+mod-id = "51shyZVL"
+version = "zze1l7gB"

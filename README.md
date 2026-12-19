@@ -8,7 +8,7 @@ After GitHub Pages is enabled for the `main` branch and repository root, the sit
 
 https://klumm.github.io/MODCODE/
 
-## Packwiz starter pack
+## MODCODE Studio\n\nOpen [Studio](https://klumm.github.io/MODCODE/app.html) for Hebrew RTL account UI, Firebase email/password auth, private JAR/ZIP uploads, and a browser code editor. Firebase setup is required; follow [SETUP.md](./SETUP.md) and publish the provided security rules.\n\nHebrew homepage: https://klumm.github.io/MODCODE/index-he.html\n\n## Packwiz starter pack
 
 The hosted starter manifest is at:
 

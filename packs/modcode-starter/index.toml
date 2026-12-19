@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "f6fdbea06ffd85d06c0563491d2ce723c59356b977bd1fa8e3fc027da6ba989d"
+hash = "cc0c6f4897d444d32b46a9faeaf31d4c4983a017149b1d9838368de86dca85a4"
 metafile = true
 
 [[files]]

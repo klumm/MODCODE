@@ -4,3 +4,38 @@ hash-format = "sha256"
 file = "README.md"
 hash = "f6fdbea06ffd85d06c0563491d2ce723c59356b977bd1fa8e3fc027da6ba989d"
 metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "71e48b5ff9ac93c3d3f6d251b14a0909becd1c46875bc7fafdd5cb837f5c3b89"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "ae6538f438e0d131a111d26f4bf45ac74ffee8e6419e669e84e0f7ebc04b2dd5"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "50cf4fadad995bc0a82b63e7482b9aacb91fe83cdbc076768c2408ff4e98b7bf"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "b5acd7b99da5eca4ae3eb2f950d6d4f98780f6a628dab42f38d358f13d858417"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "3f0f5d4eead6765c004910a914106ec13e828a6b17bb4bbfae13dec7587c65f3"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "4d5b8b6b2b80dea8472a095db0f3594273a4a6d0ccb2a87e5be98efe81abaf00"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "9e98de2bf127df1e5634c9041edd289cdf199ccd6b493b40f70353e597835489"
+metafile = true
